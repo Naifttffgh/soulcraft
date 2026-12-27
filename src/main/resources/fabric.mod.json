@@ -1,0 +1,30 @@
+{
+	"schemaVersion": 1,
+	"id": "soulcraft",
+	"version": "${version}",
+	"name": "SoulCraft",
+	"description": "The world remembers your deeds. Killing curses the land, and farming blesses it.",
+	"authors": ["Naif Hani"],
+	"contact": {
+		"sources": "https://github.com/Naifttffgh/soulcraft",
+		"issues": "https://github.com/Naifttffgh/soulcraft/issues"
+	},
+	"license": "MIT",
+	"icon": "assets/soulcraft/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": ["me.naifhani.soulcraft.SoulCraft"],
+		"client": ["me.naifhani.soulcraft.client.SoulCraftClient"],
+		"fabric-datagen": ["me.naifhani.soulcraft.client.SoulCraftDataGenerator"]
+	},
+	"mixins": [
+		"soulcraft.mixins.json",
+		{ "config": "soulcraft.client.mixins.json", "environment": "client" }
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "1.21.1",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
