@@ -1,0 +1,39 @@
+modLoader = "javafml"
+loaderVersion = "[2,)"
+issueTrackerURL = "https://github.com/Naifttffgh/soulcraft/issues"
+license = "MIT"
+
+[[mods]]
+modId = "soulcraft"
+version = "${version}"
+displayName = "SoulCraft"
+authors = "Naif Hani"
+displayURL = "https://github.com/Naifttffgh/soulcraft"
+description = '''
+The world remembers your deeds. Killing curses the land, and farming blesses it.
+'''
+logoFile = "icon.png"
+
+[[dependencies.soulcraft]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.soulcraft]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1]"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.soulcraft]]
+modId = "architectury"
+type = "required"
+versionRange = "[13.0.12,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[mixins]]
+config = "soulcraft.mixins.json"
